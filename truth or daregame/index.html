@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful glassmorphism Truth or Dare web application">
+    <title>t or d</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="container glass">
+        <h1 class="title">t <span class="highlight">or</span> d</h1>
+        
+        <div class="spin-area">
+            <div class="board glass">
+                <div class="half truth-half">TRUTH</div>
+                <div class="half dare-half">DARE</div>
+            </div>
+            <div id="arrow" class="arrow">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L12 22M12 2L5 9M12 2L19 9" stroke="url(#paint0_linear)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="12" y1="2" x2="12" y2="22" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FF3366" />
+                            <stop offset="1" stop-color="#FF9933" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <div class="center-dot"></div>
+        </div>
+
+        <button id="spinBtn" class="spin-btn glass-btn">SPIN!</button>
+    </main>
+
+    <!-- Popup Modal -->
+    <div id="popupOverlay" class="popup-overlay hidden">
+        <div class="popup-content glass">
+            <div class="glow-effect"></div>
+            <h2 id="resultTitle" class="result-title">Truth!</h2>
+            <p id="resultText" class="result-text">Are you ready?</p>
+            <button id="closeBtn" class="close-btn glass-btn">Keep Playing</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
